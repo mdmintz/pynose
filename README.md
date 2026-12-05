@@ -16,6 +16,7 @@ Changes in ``pynose`` from legacy ``nose`` include:
 * Fixes "DeprecationWarning: pkg_resources is deprecated as an API."
 * Fixes all ``flake8`` issues from the original ``nose``.
 * Replaces the ``imp`` module with the newer ``importlib`` module.
+* Replaces ``readfp()`` from ``RawConfigParser`` with ``read_file()``.
 * The default logging level now hides `"INFO"` logs for less noise.
 * Adds ``--capture-logs`` for hiding output from all logging levels.
 * Adds ``--logging-init`` to use ``logging.basicConfig(level)``.
